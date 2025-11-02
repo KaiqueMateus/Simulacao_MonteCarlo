@@ -1,4 +1,4 @@
-<h1>Tecnologias</h1>
+<h1>Ferramentas</h1>
 <ul>
   <li>Python Notebook</li>
 </ul>
